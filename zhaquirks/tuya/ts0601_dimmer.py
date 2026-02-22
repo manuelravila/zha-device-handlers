@@ -157,6 +157,7 @@ class TuyaSingleSwitchDimmerGP(TuyaDimmerSwitch):
             ("_TZE204_vevc4c6g", "TS0601"),  # BSEED
             ("_TZE204_5cuocqty", "TS0601"),  # Avatto ZDMS16-1
             ("_TZE204_nqqylykc", "TS0601"),  # Avatto ZDMS16-1
+            ("_TZE284_68utemio", "TS0601"),  # Zemismart US Zigbee Slide Dimmer
         ],
         ENDPOINTS: {
             # <SimpleDescriptor endpoint=1 profile=260 device_type=0x0100
